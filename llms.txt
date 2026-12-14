@@ -1,5 +1,5 @@
 # CheckNumber Apple ID Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Apple ID Number Checker API processes uploaded files asynchronously. This guide covers Number Checker, Email Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [apple](https://docs.checknumber.ai/apple-bulk-number-checker)
